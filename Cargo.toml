@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/chess-core",
+    "crates/chess-engine",
+    "crates/chess-review",
+    "crates/review-server",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/sairamg8/chess-review"
+description = "Hybrid Rust + Stockfish chess engine and Chess.com-style game review analyzer with CAPS accuracy, move classification, Glicko-2, and React UI"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

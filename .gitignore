@@ -1,0 +1,25 @@
+# Rust build output
+/target/
+
+# External / local chess engines (GPLv3 binary, not bundled)
+engines/
+
+# Local runtime game storage
+/data/
+
+# Web frontend dependencies and build output
+web/node_modules/
+web/dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs, OS, editors, Python cache
+*.log
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+[package]
+name = "chess-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+shakmaty = "0.27"
+rand = "0.8"

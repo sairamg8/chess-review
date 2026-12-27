@@ -1,0 +1,13 @@
+[package]
+name = "chess-review"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chess-core = { path = "../chess-core" }
+chess-engine = { path = "../chess-engine" }
+pgn-reader = "0.26"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+tokio-util = "0.7"
+async-trait = "0.1"

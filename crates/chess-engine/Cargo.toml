@@ -1,0 +1,7 @@
+[package]
+name = "chess-engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chess-core = { path = "../chess-core" }
